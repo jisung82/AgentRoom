@@ -1,6 +1,16 @@
-# AgentRoom
+# AgentRoom — Claude Code, Codex, Grok을 한 창에 모은 AI 회의실
 
-Claude, Codex, Grok을 한 창에 모아 함께 이야기하고 작업을 맡기는 Windows 프로그램입니다.
+Windows 11에서 여러 AI에게 같은 질문을 던지고, 서로의 의견을 검토하게 해 보세요. 회의방마다 참가자를 선택하고 AI 호출 횟수를 제한할 수 있습니다.
+
+**[Windows 설치 파일 받기](https://github.com/jisung82/AgentRoom/releases/latest)** · [English quick start](#english-quick-start)
+
+## 첫 회의 열기
+
+**새 회의방**을 만들고 로그인한 AI 중 둘 이상을 선택하세요. 아래 안건을 붙여 넣고 **회의 시작**을 누르세요.
+
+> 오늘 8명이 회식할 거야. 총예산은 32만 원이고 두 명은 술을 안 마셔. 한 명은 메뉴 세 가지를 추천하고, 다른 한 명은 음료까지 포함해 예상 비용을 검토해 줘. 마지막으로 다 같이 즐길 수 있는 메뉴 하나와 선택 이유를 정리해 줘.
+
+개발 계획을 검토할 때는 **“한 명은 구현 순서를 제안하고 다른 한 명은 빠진 테스트를 찾아줘”**처럼 역할을 나눠 보세요.
 
 ## 설치
 
@@ -23,3 +33,13 @@ Claude, Codex, Grok을 한 창에 모아 함께 이야기하고 작업을 맡기
 대화 기록은 내 PC의 `.agentroom` 폴더에 저장됩니다. 보낸 메시지는 답변을 위해 받는 AI의 회사로 전달됩니다.
 
 AgentRoom은 개인이 만든 프로그램이며 Anthropic, OpenAI, xAI와 관계가 없습니다.
+
+## English quick start
+
+AgentRoom is a multi-agent chat app for Windows 11 (64-bit). Bring Claude Code, OpenAI Codex and Grok into one conversation to compare ideas, debate trade-offs or review an implementation plan.
+
+1. Install and sign in to the AI tools you want to use. Your account limits apply.
+2. [Download the latest Windows installer](https://github.com/jisung82/AgentRoom/releases/latest) and run it. The installer lacks a commercial code-signing certificate, so Windows may show a warning.
+3. Create a room (**새 회의방**), select participants, enter a prompt and start the discussion (**회의 시작**).
+
+Chat history is stored on your PC in `.agentroom`. Messages are sent to the selected AI providers for processing. AgentRoom is independent of Anthropic, OpenAI and xAI.
