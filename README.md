@@ -24,6 +24,12 @@ AgentRoom brings Claude Code, OpenAI Codex and Grok into one shared conversation
 
 Free for personal, educational, research and internal business use, including monetized reviews. Resale, commercial redistribution, paid bundling and selling access require prior written permission. [Full license](LICENSE.md)
 
+## 문의 / Contact
+
+사용법이 궁금하거나 오류를 발견하셨나요? 기능 제안부터 제휴·라이선스 상담까지 [GitHub Issues](https://github.com/jisung82/AgentRoom/issues)로 편하게 문의해 주세요. 공개 게시판이므로 개인정보나 기밀은 적지 마세요.
+
+Feel free to ask questions, report bugs or discuss feature ideas, partnerships and licensing on [GitHub Issues](https://github.com/jisung82/AgentRoom/issues). Please keep personal and confidential details out of public posts.
+
 ## 설치
 
 1. [AgentRoom 내려받기](https://github.com/jisung82/AgentRoom/releases/latest)에서 `AgentRoom-Setup-….exe`를 받습니다.
