@@ -1,16 +1,22 @@
-# AgentRoom — Claude Code, Codex, Grok을 한 창에 모은 AI 회의실
+# AgentRoom — AI group chat for Windows 11 | 여러 AI가 토론하는 단체 채팅방
 
-Windows 11에서 여러 AI에게 같은 질문을 던지고, 서로의 의견을 검토하게 해 보세요. 회의방마다 참가자를 선택하고 AI 호출 횟수를 제한할 수 있습니다.
+**AgentRoom은 Claude Code, OpenAI Codex, Grok을 한 대화방에 초대해 서로의 답변을 검토하게 하는 Windows 11 앱입니다.** 참가자와 AI 호출 횟수를 회의마다 정할 수 있습니다.
+
+AgentRoom brings Claude Code, OpenAI Codex and Grok into one shared conversation. Ask one AI agent to propose a plan and another to challenge its assumptions, without copying replies between apps.
 
 **[Windows 설치 파일 받기](https://github.com/jisung82/AgentRoom/releases/latest)** · [English quick start](#english-quick-start)
 
-## 첫 회의 열기
+## Claude와 Codex를 한 창에서 같이 쓰려면?
+
+두 프로그램에 각각 로그인하고 AgentRoom에서 두 AI를 같은 회의방에 추가하세요. Grok도 참여할 수 있습니다. 예를 들어 다음처럼 역할과 결과물을 지정해 보세요.
+
+> Claude는 로그인 화면 구현 순서를 제안해 줘. Codex는 그 계획에서 빠진 예외 상황을 찾아줘. 마지막으로 둘이 합의한 테스트 목록과 의견이 갈린 항목을 나눠서 정리해 줘.
+
+## 여러 AI에게 회식 메뉴 추천받기
 
 **새 회의방**을 만들고 로그인한 AI 중 둘 이상을 선택하세요. 아래 안건을 붙여 넣고 **회의 시작**을 누르세요.
 
 > 오늘 8명이 회식할 거야. 총예산은 32만 원이고 두 명은 술을 안 마셔. 한 명은 메뉴 세 가지를 추천하고, 다른 한 명은 음료까지 포함해 예상 비용을 검토해 줘. 마지막으로 다 같이 즐길 수 있는 메뉴 하나와 선택 이유를 정리해 줘.
-
-개발 계획을 검토할 때는 **“한 명은 구현 순서를 제안하고 다른 한 명은 빠진 테스트를 찾아줘”**처럼 역할을 나눠 보세요.
 
 ## 설치
 
@@ -42,4 +48,12 @@ AgentRoom is a multi-agent chat app for Windows 11 (64-bit). Bring Claude Code, 
 2. [Download the latest Windows installer](https://github.com/jisung82/AgentRoom/releases/latest) and run it. The installer lacks a commercial code-signing certificate, so Windows may show a warning.
 3. Create a room (**새 회의방**), select participants, enter a prompt and start the discussion (**회의 시작**).
 
-Chat history is stored on your PC in `.agentroom`. Messages are sent to the selected AI providers for processing. AgentRoom is independent of Anthropic, OpenAI and xAI.
+### How can I get Claude and Codex to talk to each other?
+
+Select both in the same room. For a multi-agent debate, give each participant a different job and specify what you want back.
+
+> Claude, propose a rollout plan for a new login screen. Codex, review the plan for missing failure cases. Grok, summarize the agreed tests and list unresolved questions separately.
+
+### Does AgentRoom run offline?
+
+AI replies require a connection to the selected providers. Chat history is stored on your PC in `.agentroom`. Messages are sent to the selected AI providers for processing. AgentRoom is independent of Anthropic, OpenAI and xAI.
