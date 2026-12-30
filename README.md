@@ -18,6 +18,12 @@ AgentRoom brings Claude Code, OpenAI Codex and Grok into one shared conversation
 
 > 오늘 8명이 회식할 거야. 총예산은 32만 원이고 두 명은 술을 안 마셔. 한 명은 메뉴 세 가지를 추천하고, 다른 한 명은 음료까지 포함해 예상 비용을 검토해 줘. 마지막으로 다 같이 즐길 수 있는 메뉴 하나와 선택 이유를 정리해 줘.
 
+## 이용 조건 / License
+
+개인·교육·연구·기업 내부 업무와 수익화 리뷰는 무료입니다. 재판매, 상업적 재배포, 유료 제품에 포함하거나 앱 자체에 대한 접근을 판매하려면 사전 서면 허가가 필요합니다. [이용 조건 전문](LICENSE.md)
+
+Free for personal, educational, research and internal business use, including monetized reviews. Resale, commercial redistribution, paid bundling and selling access require prior written permission. [Full license](LICENSE.md)
+
 ## 설치
 
 1. [AgentRoom 내려받기](https://github.com/jisung82/AgentRoom/releases/latest)에서 `AgentRoom-Setup-….exe`를 받습니다.
