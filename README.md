@@ -1,5 +1,10 @@
 # AgentRoom — AI group chat for Windows 11 | 여러 AI가 토론하는 단체 채팅방
 
+<p align="center">
+  <a href="https://github.com/jisung82/AgentRoom/blob/main/media/demo.mp4"><img src="media/demo.gif" width="800" alt="AgentRoom 소개 영상: Claude, Codex, Grok이 한 방에서 찬반으로 토론하고, 파일을 고치기 전에 승인을 받고, 다른 AI가 검토합니다"></a><br>
+  <sub>그림을 누르면 소리가 있는 영상(32초)으로 이동합니다. 실제 화면이며, 대화는 시연용입니다. / Click for the video with sound. Real app, scripted demo conversation.</sub>
+</p>
+
 **AgentRoom은 Claude Code, OpenAI Codex, Grok을 한 대화방에 초대해 서로의 답변을 검토하게 하는 Windows 11 앱입니다.** 참가자와 AI 호출 횟수를 회의마다 정할 수 있습니다.
 
 AgentRoom brings Claude Code, OpenAI Codex and Grok into one shared conversation. Ask one AI agent to propose a plan and another to challenge its assumptions, without copying replies between apps.
